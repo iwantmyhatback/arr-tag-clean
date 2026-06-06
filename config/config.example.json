@@ -1,0 +1,4 @@
+{
+    "RADARR": { "URL": "http://your-radarr-host:7878", "API_KEY": "your-radarr-api-key" },
+    "SONARR": { "URL": "http://your-sonarr-host:8989", "API_KEY": "your-sonarr-api-key" }
+}
